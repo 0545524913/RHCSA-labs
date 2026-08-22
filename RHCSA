@@ -1,0 +1,20 @@
+# Gestion des fichiers — RHCSA
+
+## Objectifs
+- Créer et supprimer des fichiers
+- Créer et supprimer des répertoires
+- Copier et déplacer des fichiers
+- Rechercher des fichiers
+- Utiliser les commandes `ls`, `cd`, `mkdir`, `touch`, `cp`, `mv`, `rm`, `find`
+
+## Commandes principales
+
+```bash
+mkdir
+touch
+cp
+mv
+rm
+find
+ls
+cd
